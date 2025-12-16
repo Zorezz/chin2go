@@ -1,7 +1,8 @@
 # Chin2Go
 A very rudementary program written in Go for calculating an estimate of the amount of chins needed to reach X level while chinning.
-The program utilizes the XP data from the wiki: [Wiki][ https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies#Ranged_]
-this data assumes full elite void with ranging potions, rigour and chinning in the MM2 caves. If anyone has data on Skeletal Monkeys in MM1 caves or even just MM2 caves with less unlocks.
+The program utilizes the XP data from the wiki: https://oldschool.runescape.wiki/w/Maniacal_monkey/Strategies#Ranged
+this data assumes full elite void with ranging potions, rigour and chinning in the MM2 caves. If anyone has data on Skeletal Monkeys in MM1 caves or even just MM2 caves with less unlocks
+please don't hesitate to send an issue with it.
 
 ## Building
 Written with Go 1.25.3 but should work with lower versions as well.
@@ -29,3 +30,4 @@ but have just not gotten to it yet.
 
 
 If you notice any more bugs just send a issue and I will get to it.
+
