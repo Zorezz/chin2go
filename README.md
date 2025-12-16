@@ -27,4 +27,5 @@ It has 3 command-line flags being:
 Currently there is a problem with the calculation function for levels above 99 (virtual levels) this is something that is easy to fix
 but have just not gotten to it yet.
 
+
 If you notice any more bugs just send a issue and I will get to it.
